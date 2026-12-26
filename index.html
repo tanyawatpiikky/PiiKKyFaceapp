@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#111827"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css"><title>PIIKKY FACE SWAP STUDIO</title></head>
+<body>
+<header><div class="logo">P<span>PIIKKY</span><small>FACE SWAP STUDIO</small></div><div class="secure">● PRIVATE</div></header>
+<main>
+<section class="hero"><p>YOUR PERSONAL AI PHOTO WORKSPACE</p><h1>Face Swap,<br><em>made simple.</em></h1><div class="sub">สลับใบหน้าใน 3 ขั้นตอน ภาพอยู่บนอุปกรณ์ของคุณ</div></section>
+<section class="steps">
+<article class="panel"><div class="head"><b>01</b><div><strong>ภาพปลายทาง</strong><small>รูปที่ต้องการเปลี่ยนใบหน้า</small></div></div><label class="picker" for="target"><img id="targetView" hidden><span id="targetIcon">＋</span><strong id="targetText">แตะเพื่อเลือกรูปภาพ</strong><small>JPG · PNG · WEBP</small></label><input id="target" type="file" accept="image/*" hidden><button class="clear" data-clear="target">ล้างรูปภาพ</button></article>
+<article class="panel"><div class="head"><b>02</b><div><strong>ใบหน้าต้นฉบับ</strong><small>ใบหน้าที่ต้องการนำมาใช้</small></div></div><label class="picker" for="source"><img id="sourceView" hidden><span id="sourceIcon">＋</span><strong id="sourceText">แตะเพื่อเลือกรูปใบหน้า</strong><small>แนะนำภาพใบหน้าชัดเจน</small></label><input id="source" type="file" accept="image/*" hidden><button class="clear" data-clear="source">ล้างรูปภาพ</button></article>
+</section>
+<section class="panel action"><div class="head"><div><strong>03 · สร้างภาพใหม่</strong><small>ตรวจสอบภาพทั้งสองก่อนเริ่ม</small></div><span class="local">ON DEVICE</span></div><button id="swap" disabled>✦　สลับใบหน้า</button><p id="message">กรุณาเลือกรูปภาพทั้งสองช่อง</p></section>
+<section class="panel output"><div class="head"><div><strong>ผลลัพธ์ของคุณ</strong><small>ภาพหลังประมวลผลจะแสดงที่นี่</small></div></div><div class="result" id="result"><span>✧</span><strong>ยังไม่มีภาพผลลัพธ์</strong><small>พื้นที่แสดงภาพ Face Swap</small></div><button id="save" disabled>บันทึกภาพ</button></section>
+<div class="privacy-note">🔒 รูปภาพถูกเก็บไว้ในหน่วยความจำของเบราว์เซอร์เท่านั้น ไม่มีการอัปโหลด</div>
+</main><script src="app.js"></script></body></html>
